@@ -1,0 +1,13 @@
+{
+  "name": "gym-trainer-workspace",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "bun run --cwd apps/trainer-pwa dev",
+    "build": "bun run --cwd apps/trainer-pwa build",
+    "typecheck": "bun run --cwd apps/trainer-pwa typecheck",
+    "preview": "bun run --cwd apps/trainer-pwa preview"
+  }
+}
